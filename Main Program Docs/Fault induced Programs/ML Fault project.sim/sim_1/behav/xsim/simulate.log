@@ -1,0 +1,7 @@
+Time resolution is 1 ps
+A,B,Sum,Carry,Label
+0,0,0,0,0
+0,1,1,0,0
+1,0,1,0,0
+1,1,0,1,0
+$finish called at time : 40 ns : File "C:/Users/Vishweshwaran K/Documents/ML_Fault_Detection_HalfAdder/Phase1_Verilog/half_adder_tb.v" Line 20

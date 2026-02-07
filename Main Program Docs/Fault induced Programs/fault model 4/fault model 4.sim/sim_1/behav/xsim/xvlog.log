@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Vishweshwaran K/Documents/ML_Fault_Detection_HalfAdder/Phase1_Verilog/half_adder_fault4_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module half_adder_fault4_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Vishweshwaran K/Documents/ML Fault project/fault model 4/fault model 4.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

@@ -1,0 +1,7 @@
+Running: xsim.dir/half_adder_fault2_behav/xsimk.exe -simmode gui -wdb half_adder_fault2_behav.wdb -simrunnum 0 -socket 62374
+Design successfully loaded
+Design Loading Memory Usage: 13676 KB (Peak: 13676 KB)
+Design Loading CPU Usage: 93 ms
+Simulation completed
+Simulation Memory Usage: 14600 KB (Peak: 14600 KB)
+Simulation CPU Usage: 155 ms

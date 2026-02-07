@@ -1,0 +1,8 @@
+Time resolution is 1 ps
+Time	 A	 B	 | Sum	 Carry
+---------------------------------------
+10000	 0	 0	 | 0	 0
+20000	 0	 1	 | 0	 0 (FAULT EXPECTED)
+30000	 1	 0	 | 0	 0 (FAULT EXPECTED)
+40000	 1	 1	 | 0	 1
+$finish called at time : 50 ns : File "C:/Users/Vishweshwaran K/Documents/ML_Fault_Detection_HalfAdder/Phase1_Verilog/half_adder_fault1_tb.v" Line 47
